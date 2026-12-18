@@ -3,7 +3,7 @@
 
 package:
   name: r-psych
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 81cfacc5254b139323275a35cf0238dbefd23783b6deb3f4e01a40b0f2b2147f
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
